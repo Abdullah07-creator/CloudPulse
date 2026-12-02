@@ -1,0 +1,16 @@
+# Terraform local cache, state, and variable files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+# Python & environment secrets
+__pycache__/
+*.pyc
+.env
+venv/
+
+# OS & Editor files
+.DS_Store
+.vscode/
